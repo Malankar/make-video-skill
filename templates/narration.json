@@ -1,0 +1,6 @@
+[
+ {"id": "s01", "scene": "Title", "text": "This is a short explainer. In about two minutes: the problem, how it works, and what comes next."},
+ {"id": "s02", "scene": "Key terms", "text": "First, three words. A service is a program that answers requests. A cache is a store of answers we already have. An embedding is a list of numbers that captures what a sentence means."},
+ {"id": "s03", "scene": "The flow", "text": "A request comes in. The service checks the cache for an exact match. If it finds one, it returns the approved answer straight away."},
+ {"id": "s04", "scene": "Closing", "text": "The one thing to remember, said in five words."}
+]
