@@ -4,7 +4,7 @@ A Claude Code skill that turns a brief into a narrated explainer video. You get 
 
 Everything runs on your own Mac. Slides are HTML rendered with Playwright, the voiceover is made with the free Kokoro-82M model (no network needed after setup), and ffmpeg puts it all together.
 
-**Example:** the [ClaudeDictate explainer video](VIDEO-LINK-PLACEHOLDER) was made with this skill. (Link to be added once the video is published.)
+**Example:** the [ClaudeDictate explainer video](https://youtu.be/Q4MZ2HP7PSM) was made with this skill.
 
 ## What it does
 
