@@ -24,7 +24,7 @@ Everything runs on your own Mac. Slides are HTML rendered with Playwright, the v
 ## Install
 
 ```bash
-git clone <this repo> ~/.claude/skills/make-video
+git clone https://github.com/Malankar/make-video-skill ~/.claude/skills/make-video
 cd ~/.claude/skills/make-video
 npm install
 npx playwright install chromium
